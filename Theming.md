@@ -30,7 +30,7 @@ To create a custom theme for `json2html`, follow these steps:
 3. Export the theme object as a default export;
 4. Then, just import your new custom theme by using:
 ```js 
-import customTheme from "./themes/user.theme.js"
+import userTheme from "./themes/user.theme.js"
 ```
 
 A custom themes provides flexibility to define custom colors and styles, allowing you to customize the look of the rendered HTML to match your preferences or project requirements.
